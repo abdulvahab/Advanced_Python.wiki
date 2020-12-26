@@ -1,3 +1,5 @@
 * [[Resources]]
 * [[Parallel Programming]]
 * [[DevOps]]
+* [[OOP]]
+* [[Standard Libraries]]
