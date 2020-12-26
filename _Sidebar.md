@@ -1,3 +1,3 @@
-[[Resources]]
-[[Parallel Programming]]
-[[DevOps]]
+* [[Resources]]
+* [[Parallel Programming]]
+* [[DevOps]]
