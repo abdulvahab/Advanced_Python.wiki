@@ -3,8 +3,12 @@ Links to tutorials and article
 
     https://stackabuse.com/parallel-processing-in-python/#disqus_thread
     https://www.machinelearningplus.com/python/parallel-processing-python/
-
+    https://realpython.com/lessons/asynchronous-generators-python/
 Look into..
 
     Dask: https://dask.org/
     Asyncio : https://docs.python.org/3/library/asyncio.html
+```
+Courses
+- https://www.linkedin.com/learning/python-parallel-and-concurrent-programming-part-1/multiple-threads-python-demo?u=2183289
+```
