@@ -8,7 +8,12 @@ Look into..
 
     Dask: https://dask.org/
     Asyncio : https://docs.python.org/3/library/asyncio.html
-```
+
 Courses
+```
 - https://www.linkedin.com/learning/python-parallel-and-concurrent-programming-part-1/multiple-threads-python-demo?u=2183289
+```
+Official Documentation
+```
+- Threding : https://docs.python.org/2/library/threading.html#thread-objects
 ```
