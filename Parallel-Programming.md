@@ -17,4 +17,7 @@ Courses
 Official Documentation
 ```
 - Threding : https://docs.python.org/2/library/threading.html#thread-objects
+- WebSockets : https://websockets.readthedocs.io/en/stable/intro.html
+- aiohttp: https://docs.aiohttp.org/en/stable/
+- 
 ```
